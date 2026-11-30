@@ -8,13 +8,19 @@ NPM Download Statistics for NicBell Open Source Projects. Updated Daily.
 
 <!-- Please do not modify this auto generated content -->
 <!-- AUTO-GENERATED-CONTENT:START (PACKAGES) -->
-| Name                                                 | Downloads                                                                    |
-| ---------------------------------------------------- | ---------------------------------------------------------------------------- |
-| **Total**                                            | **Internal Server Error/api/download-counts02,026-11-29T05:31:52.944+00:00** |
-| [error](https://www.npmjs.com/package/error)         | Internal Server Error                                                        |
-| [timestamp](https://www.npmjs.com/package/timestamp) | 2,026-11-29T05:31:52.944+00:00                                               |
-| [path](https://www.npmjs.com/package/path)           | /api/download-counts                                                         |
-| **Total**                                            | **Internal Server Error/api/download-counts02,026-11-29T05:31:52.944+00:00** |
+| Name                                                                       | Downloads     |
+| -------------------------------------------------------------------------- | ------------- |
+| **Total**                                                                  | **3,060,995** |
+| [lite-ready](https://www.npmjs.com/package/lite-ready)                     | 2,890,545     |
+| [postscss](https://www.npmjs.com/package/postscss)                         | 96,236        |
+| [grunt-shimly](https://www.npmjs.com/package/grunt-shimly)                 | 18,690        |
+| [shimly](https://www.npmjs.com/package/shimly)                             | 14,831        |
+| [parsehtml](https://www.npmjs.com/package/parsehtml)                       | 14,254        |
+| [attach.js](https://www.npmjs.com/package/attach.js)                       | 10,615        |
+| [utube](https://www.npmjs.com/package/utube)                               | 10,013        |
+| [daccord-validation](https://www.npmjs.com/package/daccord-validation)     | 4,280         |
+| [angular-scriptloader](https://www.npmjs.com/package/angular-scriptloader) | 1,531         |
+| **Total**                                                                  | **3,060,995** |
 <!-- AUTO-GENERATED-CONTENT:END -->
 
 ### Wanna use `npm-statistics`?
