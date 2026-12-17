@@ -10,17 +10,17 @@ NPM Download Statistics for NicBell Open Source Projects. Updated Daily.
 <!-- AUTO-GENERATED-CONTENT:START (PACKAGES) -->
 | Name                                                                       | Downloads     |
 | -------------------------------------------------------------------------- | ------------- |
-| **Total**                                                                  | **3,073,961** |
-| [lite-ready](https://www.npmjs.com/package/lite-ready)                     | 2,902,710     |
-| [postscss](https://www.npmjs.com/package/postscss)                         | 96,496        |
-| [grunt-shimly](https://www.npmjs.com/package/grunt-shimly)                 | 18,895        |
-| [shimly](https://www.npmjs.com/package/shimly)                             | 14,936        |
-| [parsehtml](https://www.npmjs.com/package/parsehtml)                       | 14,297        |
+| **Total**                                                                  | **3,075,067** |
+| [lite-ready](https://www.npmjs.com/package/lite-ready)                     | 2,903,800     |
+| [postscss](https://www.npmjs.com/package/postscss)                         | 96,503        |
+| [grunt-shimly](https://www.npmjs.com/package/grunt-shimly)                 | 18,896        |
+| [shimly](https://www.npmjs.com/package/shimly)                             | 14,938        |
+| [parsehtml](https://www.npmjs.com/package/parsehtml)                       | 14,300        |
 | [attach.js](https://www.npmjs.com/package/attach.js)                       | 10,653        |
 | [utube](https://www.npmjs.com/package/utube)                               | 10,085        |
 | [daccord-validation](https://www.npmjs.com/package/daccord-validation)     | 4,339         |
-| [angular-scriptloader](https://www.npmjs.com/package/angular-scriptloader) | 1,550         |
-| **Total**                                                                  | **3,073,961** |
+| [angular-scriptloader](https://www.npmjs.com/package/angular-scriptloader) | 1,553         |
+| **Total**                                                                  | **3,075,067** |
 <!-- AUTO-GENERATED-CONTENT:END -->
 
 ### Wanna use `npm-statistics`?
