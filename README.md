@@ -8,19 +8,10 @@ NPM Download Statistics for NicBell Open Source Projects. Updated Daily.
 
 <!-- Please do not modify this auto generated content -->
 <!-- AUTO-GENERATED-CONTENT:START (PACKAGES) -->
-| Name                                                                       | Downloads     |
-| -------------------------------------------------------------------------- | ------------- |
-| **Total**                                                                  | **3,076,333** |
-| [lite-ready](https://www.npmjs.com/package/lite-ready)                     | 2,904,921     |
-| [postscss](https://www.npmjs.com/package/postscss)                         | 96,551        |
-| [grunt-shimly](https://www.npmjs.com/package/grunt-shimly)                 | 18,928        |
-| [shimly](https://www.npmjs.com/package/shimly)                             | 14,953        |
-| [parsehtml](https://www.npmjs.com/package/parsehtml)                       | 14,319        |
-| [attach.js](https://www.npmjs.com/package/attach.js)                       | 10,658        |
-| [utube](https://www.npmjs.com/package/utube)                               | 10,100        |
-| [daccord-validation](https://www.npmjs.com/package/daccord-validation)     | 4,347         |
-| [angular-scriptloader](https://www.npmjs.com/package/angular-scriptloader) | 1,556         |
-| **Total**                                                                  | **3,076,333** |
+| Name      | Downloads |
+| --------- | --------- |
+| **Total** | **0**     |
+| **Total** | **0**     |
 <!-- AUTO-GENERATED-CONTENT:END -->
 
 ### Wanna use `npm-statistics`?
